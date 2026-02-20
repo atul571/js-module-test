@@ -1,0 +1,43 @@
+<svg width="300" height="280" xmlns="http://www.w3.org/2000/svg">
+  <!-- Definitions for arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ffffff" />
+    </marker>
+  </defs>
+
+  <!-- Title (Optional, leaving out as h2 is in HTML) -->
+
+  <!-- Layout: Triangle. Paper (Top Left), Scissors (Top Right), Rock (Bottom) -->
+  
+  <!-- Positions:
+       Paper: 60, 60
+       Scissors: 240, 60
+       Rock: 150, 220
+  -->
+
+  <!-- Connectivity paths (Arrows) -->
+  <!-- Scissors beats Paper (Right to Left) -->
+  <path d="M 190 60 L 110 60" stroke="#ffffff" stroke-width="4" fill="none" marker-end="url(#arrowhead)" />
+  
+  <!-- Paper beats Rock (Top Left to Bottom) -->
+  <path d="M 60 110 L 120 190" stroke="#ffffff" stroke-width="4" fill="none" marker-end="url(#arrowhead)" />
+
+  <!-- Rock beats Scissors (Bottom to Top Right) -->
+  <path d="M 180 190 L 240 110" stroke="#ffffff" stroke-width="4" fill="none" marker-end="url(#arrowhead)" />
+
+
+  <!-- Nodes -->
+  <!-- Paper Node -->
+  <circle cx="60" cy="60" r="40" fill="#ffffff" stroke="#FFA943" stroke-width="8" />
+  <text x="60" y="75" font-size="40" text-anchor="middle" font-family="Arial, sans-serif">✋</text>
+
+  <!-- Scissors Node -->
+  <circle cx="240" cy="60" r="40" fill="#ffffff" stroke="#BD00FF" stroke-width="8" />
+  <text x="240" y="75" font-size="40" text-anchor="middle" font-family="Arial, sans-serif">✌️</text>
+
+  <!-- Rock Node -->
+  <circle cx="150" cy="220" r="40" fill="#ffffff" stroke="#0074B6" stroke-width="8" />
+  <text x="150" y="235" font-size="40" text-anchor="middle" font-family="Arial, sans-serif">✊</text>
+
+</svg>
